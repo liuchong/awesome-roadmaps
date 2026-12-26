@@ -87,6 +87,7 @@ Type badges indicate the current resource type or status.
 - [LLM Systems Engineering Roadmap](https://github.com/h9-tec/llm-systems-engineering-roadmap) - Practical LLM systems roadmap covering internals, inference, RAG, agents, evaluation, and production architecture. <img alt="GitHub repo" src="https://img.shields.io/badge/GitHub-Repo-181717?logo=github">
 - [Machine Learning Roadmap](https://quiddityml.com/blog/how-to-learn-machine-learning-roadmap/) - Self-study machine learning roadmap covering Python, mathematics, PyTorch, and ML foundations, with staged concept lists and study-time estimates. <img alt="Year 2026" src="https://img.shields.io/badge/Year-2026-brightgreen"> <img alt="Blog article" src="https://img.shields.io/badge/Blog-Article-0A66C2">
 - [NLP Roadmap](https://github.com/graykode/nlp-roadmap) - NLP study roadmap with mind maps and keyword-based learning guidance. <img alt="Year 2019" src="https://img.shields.io/badge/Year-2019-yellow"> <img alt="GitHub repo" src="https://img.shields.io/badge/GitHub-Repo-181717?logo=github">
+- [SkillHack AI Career Roadmaps](https://skillhack.io/career-paths) - Roadmaps for AI roles and for using AI in existing jobs, with study notes, reading links and practice questions.
 
 ## Security
 - [Cybersecurity Skills and Career Roadmap](https://github.com/jassics/cybersecurity-roadmap) - Cybersecurity roadmap spanning web, network, cloud, container security, DevSecOps, and role-specific guidance. <img alt="GitHub repo" src="https://img.shields.io/badge/GitHub-Repo-181717?logo=github">
